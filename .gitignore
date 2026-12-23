@@ -1,0 +1,18 @@
+# MATLAB / Simulink generated files
+slprj/
+*.slxc
+*.asv
+*.m~
+*.autosave
+codegen/
+sccprj/
+
+# SolidWorks backup / lock files
+~$*
+*.sldprt.bak
+*.sldasm.bak
+
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini
